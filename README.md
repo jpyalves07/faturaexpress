@@ -1,4 +1,4 @@
-# 💳 SaaS de Cobrança Recorrente
+# 💳 SaaS de Cobrança Recorrente - Não Terminado!
 
 > **Sistema completo de geração, gerenciamento e envio de cobranças recorrentes com integração a gateways de pagamento.**
 
